@@ -3,13 +3,13 @@ import PageEffects from '@/components/PageEffects';
 
 export const metadata = {
   title: 'Contact Our Production Studio | Book Your Dubai Session',
-  description: 'Ready to upscale your brand&apos;s digital presence? Get in touch with us to book a pro recording studio session or consult on high-end commercial video shoots.',
+  description: 'Ready to upscale your brand&apos;s digital presence? Get in touch with us to book a pro recording studio session',
   keywords: 'best audio recording studio in dubai, photo studio in dubai, cheap website design dubai, commercial video production dubai, corporate video production uae, professional photography dubai, corporate photography dubai, corporate video production dubai, corporate video production abu dhabi, corporate video production sharjah, corporate video production ajman, corporate video production fujairah, corporate video production ras al khaimah, corporate video production umm al quwain',
   openGraph: {
     type: 'website',
     url: 'https://www.ibcstudio.com/contact',
     title: 'Contact Our Production Studio | Book Your Dubai Session',
-    description: 'Ready to upscale your brand&apos;s digital presence? Get in touch with us to book a pro recording studio session or consult on high-end commercial video shoots.',
+    description: 'Ready to upscale your brand&apos;s digital presence? Get in touch with us to book a pro recording studio session',
     siteName: 'IBC Studio',
     locale: 'en_US',
   },

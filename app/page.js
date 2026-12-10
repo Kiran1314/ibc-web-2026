@@ -8,16 +8,22 @@ import PageEffects from '@/components/PageEffects';
 import Image from 'next/image';
 
 export const metadata = {
-  title: 'Audio-Video Production House Dubai | IBC Studio',
-  description: 'Discover the best audio-video production house in Dubai. We offer top-notch digital media creation, professional audio recording, and production services.',
+  title: 'Best IVR, Audio & Video Recording in Dubai | IBC Studio',
+  description: 'IBC Studio offers the best IVR recording, professional audio recording, and premium video recording services in Dubai. Top-notch digital media production house.',
   keywords: [
-     'best audio recording studio in dubai', 'audio video company in dubai', 'production house in dubai', 'media production company in dubai', 'best production company in dubai'
+    'best ivr recording in dubai', 
+    'best audio recording in dubai', 
+    'best video recording in dubai',
+    'best audio recording studio in dubai', 
+    'audio video company in dubai', 
+    'production house in dubai', 
+    'media production company in dubai'
   ],
   openGraph: {
     type: 'website',  
     url: 'https://www.ibcstudio.com/',  
-    title: 'Audio-Video Production House Dubai | IBC Studio',  
-    description: 'Discover the best audio-video production house in Dubai. We offer top-notch digital media creation, professional audio recording, and production services',
+    title: 'Best IVR, Audio & Video Recording in Dubai | IBC Studio',  
+    description: 'IBC Studio offers the best IVR recording, professional audio recording, and premium video recording services in Dubai. Top-notch digital media production house.',
     siteName: 'IBC Studio',  
     locale: 'en_US',  
   },
@@ -29,6 +35,7 @@ export const metadata = {
       "image": "https://www.ibcstudio.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2FLogo.9a5f742b.png&w=640&q=75",
       "url": "https://www.ibcstudio.com",
       "telephone": "+971552912810",
+      "description": "Premium production house in Dubai offering the best IVR recording, audio recording, and video recording services.",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "IBN Batuta Gate Office, P.O. Box: 120472, Dubai, UAE",
