@@ -1,4 +1,5 @@
 import { NextResponse } from 'next/server';
+import { revalidatePath } from 'next/cache';
 import { connectToDatabase } from '@/lib/mongodb';
 import Blog from '@/models/Blog';
 import slugify from 'slugify';
@@ -18,6 +19,7 @@ export async function POST(request) {
   
   try {
     const newBlog = await Blog.create({ ...data, slug });
+    revalidatePath('/blogs');
     return NextResponse.json(newBlog, { status: 201 });
   } catch (error) {
     return NextResponse.json({ error: error.message }, { status: 400 });
