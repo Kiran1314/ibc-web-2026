@@ -40,6 +40,7 @@ export default async function BlogPostPage({ params }) {
 
   // Transform Quill's standard HTML into your exact inline styled HTML
   const formattedContent = blog.content
+    .replace(/&nbsp;|&#0*160;|&#x0*a0;|\u00a0/gi, ' ')
     // 1. Target justified paragraphs specifically to ensure they get anti-split styles
     .replace(
       /<p class="ql-align-justify">/g, 

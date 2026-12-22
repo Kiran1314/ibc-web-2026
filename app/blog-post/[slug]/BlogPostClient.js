@@ -69,7 +69,7 @@ export default function BlogPostClient({ children }) {
           font-family: 'Work Sans', sans-serif !important;
           white-space: normal !important; 
           word-break: normal !important; 
-          overflow-wrap: break-word !important;
+          overflow-wrap: normal !important;
           -webkit-hyphens: none !important;
           -moz-hyphens: none !important;
           -ms-hyphens: none !important;
@@ -80,16 +80,25 @@ export default function BlogPostClient({ children }) {
           Target all Quill-injected P tags 
           text-align: justify creates the block paragraph look
         */
-                .article-content p { 
-            textAlign: 'justify',
-        
-        fontSize: '17px',
-        lineHeight: '1.8',
-        color: 'var(--txt2, #b0b0b0)',
-        marginBottom: '24px',
-        width: '100%',
-        display: 'block'
-            }
+        .article-content {
+          color: var(--mid, #d1d5db) !important;
+        }
+
+        .article-content p,
+        .article-content p *,
+        .article-content li,
+        .article-content li * {
+          color: var(--mid, #d1d5db) !important;
+        }
+
+        .article-content p {
+          text-align: justify;
+          font-size: 17px;
+          line-height: 1.8;
+          margin-bottom: 24px;
+          width: 100%;
+          display: block;
+        }
 
         .article-content p:has(br):empty,
         .article-content p:empty {
@@ -101,6 +110,16 @@ export default function BlogPostClient({ children }) {
           font-weight: 700 !important; 
           color: #fff !important;
           text-align: left !important;
+        }
+
+        .article-content h2 *,
+        .article-content h3 * {
+          color: #fff !important;
+        }
+
+        .article-content p a,
+        .article-content li a {
+          color: #60a5fa !important;
         }
 
         .article-content h2, .article-content h3 {

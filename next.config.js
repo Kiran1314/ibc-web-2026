@@ -14,6 +14,12 @@ const nextConfig = {
         port: '',
         pathname: '/**',
       },
+      {
+        protocol: 'https',
+        hostname: 'storage.ibcstudio.com',
+        port: '',
+        pathname: '/ibc-blog-media/**',
+      },
     ],
   },
 };
