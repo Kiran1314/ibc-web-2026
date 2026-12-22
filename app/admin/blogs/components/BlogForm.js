@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import { Container, TextField, Button, Typography, Box, Fade, Paper, Alert, Snackbar } from '@mui/material';
 import slugify from 'slugify';
 import { useRouter } from 'next/navigation';
@@ -11,16 +11,13 @@ const ReactQuill = dynamic(() => import('react-quill-new'), { ssr: false });
 
 export default function BlogForm({ initialData = null, isEditing = false }) {
   const router = useRouter();
-  const [formData, setFormData] = useState({
+  const [formData, setFormData] = useState(() => ({
     title: '', slug: '', image: '', tag: '', content: '',
-    metaDescription: '', metaKeywords: '', ogTitle: '', ogDescription: ''
-  });
+    metaDescription: '', metaKeywords: '', ogTitle: '', ogDescription: '',
+    ...initialData,
+  }));
   const [status, setStatus] = useState({ open: false, error: false, message: '' });
   const [loading, setLoading] = useState(false);
-
-  useEffect(() => {
-    if (initialData) setFormData(initialData);
-  }, [initialData]);
 
   const handleTitleChange = (e) => {
     const title = e.target.value;
@@ -130,7 +127,7 @@ export default function BlogForm({ initialData = null, isEditing = false }) {
               <ReactQuill 
                 theme="snow" 
                 value={formData.content} 
-                onChange={(content) => setFormData({ ...formData, content })} 
+                onChange={(content) => setFormData((prev) => ({ ...prev, content }))}
                 modules={{
                   toolbar: [
                     [{ 'header': [2, 3, false] }],
