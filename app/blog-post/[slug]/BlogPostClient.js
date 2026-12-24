@@ -13,7 +13,7 @@ export default function BlogPostClient({ children }) {
 
     const revealElements = containerRef.current?.querySelectorAll('.reveal');
     if (revealElements && revealElements.length > 0) {
-      const observerOptions = { root: null, rootMargin: '0px 0px -60px 0px', threshold: 0.12 };
+      const observerOptions = { root: null, rootMargin: '0px 0px -60px 0px', threshold: 0 };
       const observer = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) entry.target.classList.add('in-view');
@@ -128,7 +128,7 @@ export default function BlogPostClient({ children }) {
           margin: 48px 0 24px !important; 
         }
 
-        .article-wrap img, .article-content img { 
+        .article-content img {
           width: 100% !important; 
           max-width: 100% !important;
           border-radius: 8px !important; 
@@ -138,6 +138,24 @@ export default function BlogPostClient({ children }) {
 
         .article-content img {
           margin: 32px 0 !important; 
+        }
+
+        .article-content ul,
+        .article-content ol {
+          margin: 0 0 24px !important;
+          padding-left: 1.5em !important;
+        }
+
+        .article-content li {
+          margin-bottom: 0.6em;
+          padding-left: 0.25em;
+          line-height: 1.7;
+        }
+
+        .article-content li::marker {
+          color: var(--sage, #93c4b3);
+          font-size: 1.15em;
+          font-weight: 700;
         }
 
         /* 
